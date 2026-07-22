@@ -1,0 +1,66 @@
+.activities-section {
+  background: linear-gradient(
+    135deg,
+    #021024 0%,
+    #052659 35%,
+    #0d47a1 70%,
+    #0d6efd 100%
+  );
+  color: white;
+
+}
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+.activities-section .card {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.activities-section .carousel-control-prev,
+.activities-section .carousel-control-next {
+  width: 8%;
+}
+
+.activities-section .carousel-indicators button {
+  background-color: #0d6efd;
+}
+
+.activities-section .carousel-item {
+  padding: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(32%) sepia(97%) saturate(3000%)
+          hue-rotate(210deg) brightness(100%)
+          contrast(100%);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 3rem;
+  height: 3rem;
+  filter: invert(24%) sepia(98%) saturate(2678%) hue-rotate(210deg)
+    brightness(95%) contrast(98%);
+}
+
+.hero-content {
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

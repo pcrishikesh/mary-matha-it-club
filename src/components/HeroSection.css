@@ -1,0 +1,83 @@
+.hero-section {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(2, 16, 36, 0.75),
+      rgba(5, 38, 89, 0.75)
+    ),
+    url("https://marymathacollege.ac.in/crm/public/uploads/banner_images/2024_05_13_11_37_57_IMG-20240508-WA0051.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  width: 100%;
+  color: white;
+}
+
+.hero-badge {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+
+  padding: 10px 20px;
+  border-radius: 50px;
+
+  border: 1px solid rgba(255,255,255,0.2);
+
+  font-weight: 600;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-top: 20px;
+}
+
+.hero-title span {
+  color: #0d6efd;
+  text-shadow: 0 0 20px rgba(13, 110, 253, 0.8);
+}
+
+.hero-description {
+  max-width: 750px;
+  margin: 25px auto;
+
+  font-size: 1.25rem;
+  color: #e5e7eb;
+}
+
+.btn-primary {
+  padding: 12px 30px;
+  font-weight: 600;
+}
+
+.btn-outline-light {
+  padding: 12px 30px;
+  font-weight: 600;
+}
+
+.hero-title,
+.hero-description,
+.hero-badge {
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,170 @@
+.activities-section {
+  
+
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.activities-section {
+  background-color: white;
+}
+
+.activities-section::before {
+  content: "";
+
+  position: absolute;
+
+  width: 600px;
+  height: 600px;
+
+  background: #0d6efd;
+
+  filter: blur(200px);
+
+  opacity: 0.15;
+
+  top: -250px;
+  right: -150px;
+}
+
+.activity-badge {
+  display: inline-block;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  padding: 10px 20px;
+
+  border-radius: 50px;
+
+  backdrop-filter: blur(10px);
+
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+.activity-heading {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+
+  font-weight: 800;
+
+  color: white;
+}
+
+.activity-subtitle {
+  max-width: 700px;
+
+  margin: auto;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 1.1rem;
+}
+
+.activity-card {
+  max-width: 1050px;
+
+  border-radius: 25px;
+
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.08);
+
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+
+  transition: 0.4s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-8px);
+}
+
+.image-wrapper {
+  overflow: hidden;
+  height: 100%;
+}
+
+.activity-image {
+  width: 100%;
+  height: 400px;
+
+  object-fit: cover;
+
+  cursor: pointer;
+
+  transition: 0.6s ease;
+}
+
+.activity-image:hover {
+  transform: scale(1.08);
+}
+
+.activity-date {
+  color: #66b2ff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.activity-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: white;
+}
+
+.activity-description {
+  color: rgba(255, 255, 255, 0.8) !important;
+  line-height: 1.8;
+}
+
+.activity-btn {
+  border: none;
+
+  background: linear-gradient(
+    135deg,
+    #0d6efd,
+    #4f8cff
+  );
+
+  color: white;
+
+  padding: 12px 28px;
+
+  border-radius: 50px;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.activity-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.4);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: brightness(0) invert(1);
+  transform: scale(1.6);
+}
+
+.modal-content {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+@media (max-width: 992px) {
+  .activity-image {
+    height: 280px;
+  }
+
+  .activity-title {
+    font-size: 1.6rem;
+  }
+}

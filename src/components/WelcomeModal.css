@@ -1,0 +1,68 @@
+.modal-content {
+  background: transparent;
+  border: none;
+}
+
+.welcome-modal {
+  background: linear-gradient(
+    135deg,
+    #021024,
+    #052659,
+    #0d6efd
+  );
+  border-radius: 25px;
+  overflow: hidden;
+  color: white;
+  animation: zoomIn 0.7s ease;
+  position: relative;
+}
+
+.glow-circle {
+  width: 250px;
+  height: 250px;
+  background: #0d6efd;
+  filter: blur(120px);
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  opacity: 0.6;
+}
+
+.welcome-title {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-shadow: 0 0 15px #0d6efd;
+}
+
+.welcome-subtitle {
+  font-size: 1.2rem;
+  color: #dbeafe;
+  letter-spacing: 4px;
+}
+
+.explore-btn {
+  background: white;
+  color: #0d6efd;
+  border: none;
+  font-weight: 700;
+  padding: 12px 35px;
+  border-radius: 50px;
+  transition: 0.3s;
+}
+
+.explore-btn:hover {
+  transform: scale(1.08);
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
