@@ -3,6 +3,11 @@ import { Container, Row, Col, Card, Modal } from "react-bootstrap";
 import Carousel from "react-bootstrap/Carousel";
 import "./Activities.css";
 
+import img1 from "../assets/images/activites/image1.jpg"
+import img2 from "../assets/images/activites/image2.jpg"
+import img3 from "../assets/images/activites/image3.jpg"
+import img4 from "../assets/images/activites/image4.jpg"
+
 function Activities() {
   const [show, setShow] = useState(false);
   const [selectedImage, setSelectedImage] = useState("");
@@ -16,47 +21,44 @@ function Activities() {
 
   const activities = [
     {
-      title: "Web Development Workshop",
-      date: "15 March 2026",
-      image:
-        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
+      title: "Plant Identification Campaign",
+      date: "5 June 2026",
+      image:img1,
       description:
-        "Students learned React, Bootstrap, and modern web development practices.",
+        "Conducted a Plant Identification Campaign across the campus to promote environmental awareness. Students identified and documented various plant species, encouraging biodiversity conservation and the use of digital tools for learning about native plants.",
     },
     {
-      title: "Hackathon 2026",
-      date: "20 April 2026",
-      image:
-        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
-      description:
-        "Teams collaborated to build innovative software solutions within 24 hours.",
+      title:"Alan Turing Day Documentary Screening",
+      date:"24 june 2026",
+      image:img2,
+      description:`Organized a screening of the documentary "The Life and Death of Alan Turing" in connection with Alan Turing Day for IT Club members. The programme highlighted Alan Turing's pioneering contributions to computer science and artificial intelligence, followed by a discussion among participants. Eight students participated in the programme.`,
     },
     {
-      title: "AI & Future Tech Seminar",
-      date: "10 May 2026",
-      image:
-        "https://images.unsplash.com/photo-1485827404703-89b55fcc595e",
-      description:
-        "Industry experts shared insights on AI, machine learning, and emerging technologies.",
+      title:"Cyber Security Awareness Campaign",
+      date:"17 july 2026",
+      image:img3,
+      description:" Conducted a campus-wide Cyber Security Awareness Campaign focusing on safe online practices, password security, phishing awareness, digital privacy, and responsible internet usage. Awareness materials and promotional posters were prepared as part of the campaign.",
     },
+    {
+      title:"FIFA World Cup Winner Prediction Contest",
+      date:"june-july 2026",
+      image:img4,
+      description:"Organized a FIFA World Cup Winner Prediction Contest online thorugh the website developed by IT club member , Mr Faris Moideen to engage students during the tournament. Participants predicted the eventual FIFA World Cup champion, promoting interaction and enthusiasm among students through a fun, technology-enabled activity."
+    }
+    
   ];
 
   return (
     <section className="activities-section py-5">
       <Container>
         <div className="text-center mb-5">
-          <span className="activity-badge">
-            🚀 EVENTS & WORKSHOPS
-          </span>
+      
 
           <h2 className="activity-heading mt-4">
-            Our Activities
+            IT Club Activities (2026)
           </h2>
 
-          <p className="activity-subtitle mt-3">
-            Discover workshops, hackathons, seminars, and innovative
-            events organized by the Mary Matha IT Club.
-          </p>
+        
         </div>
 
         <Carousel

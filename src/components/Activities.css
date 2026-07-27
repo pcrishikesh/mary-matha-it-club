@@ -7,7 +7,20 @@
 }
 
 .activities-section {
-  background-color: white;
+  background: linear-gradient(
+    135deg,
+    #021024,
+    #052659,
+    #0d47a1
+  );
+
+  color: white;
+
+  padding: 80px 0 30px;
+
+  position: relative;
+
+  overflow: hidden;
 }
 
 .activities-section::before {
